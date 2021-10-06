@@ -36,7 +36,7 @@ Editing Your feed
 
 ## `/results`
 
-`GET /results`
+* `GET /results`
 
 If there were no results, redirect to home
 
