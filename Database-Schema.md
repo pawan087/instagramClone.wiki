@@ -1,5 +1,4 @@
-
-## `users`
+## `Users`
  
 | column name       | datatype           | details  |
 | ------------- |:-------------:| -----|
@@ -23,6 +22,8 @@
 | email | String      | not null, unique    |
 | image_url | String      | not null    |
 
+* `user_id` references `Users` table
+
 ## `Likes`
  
 | column name       | datatype           | details  |
@@ -30,6 +31,8 @@
 | id      | integer | not null, primary key |
 |   user_id    | integer      | not null  |
 |   image_id    | integer     | not null  |
+* `user_id` references `Users` table
+* `image_id` references `Images` table
 
 ## `Comments`
  
@@ -39,6 +42,9 @@
 |   user_id    | integer      | not null  |
 |   image_id    | integer      | not null  |
 | body | String      |   not null  |
+* `user_id` references `Users` table
+* `image_id` references `Images` table
+
 
 ## `Following`
 
