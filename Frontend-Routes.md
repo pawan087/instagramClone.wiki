@@ -21,9 +21,17 @@ This page displays a Signup form
 
 ## `/:userProfile`
 
-Browsing through a user's feed
+Browsing through a user's feed or your feed
 
 * `GET /:userProfile`
+
+Editing Your feed
+
+* `POST /:userProfile`
+
+* `PUT /:userProfile`
+
+* `DELETE /:userProfile`
 
 
 ## `/directInbox`
