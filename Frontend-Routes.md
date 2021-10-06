@@ -7,4 +7,4 @@ If the user is authenticated, It will show the Photo feed
 
 * `GET /`
 
-* 'POST /login'
+* `POST /login`
