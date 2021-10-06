@@ -21,4 +21,17 @@ This page displays a Signup form
 
 ## `/:userProfile`
 
-* `GET /:user`
+Browsing through a user's feed
+
+* `GET /:userProfile`
+
+
+## `/directInbox`
+
+The logged in users message inbox
+
+* `GET /directInbox`
+
+* `POST /directInbox`
+
+* `DELETE /directInbox`
