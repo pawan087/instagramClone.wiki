@@ -30,6 +30,7 @@
        * All users can see how many likes a comment has
 
 5. Following and Photo feed
+
        * A logged in user can follow another user. 
        * Every user has a global follower count that is persistent in 
          the database
