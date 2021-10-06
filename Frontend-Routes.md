@@ -34,6 +34,13 @@ Editing Your feed
 * `DELETE /:userProfile`
 
 
+## `/results`
+
+`GET /results`
+
+If there were no results, redirect to home
+
+
 ## `/directInbox`
 
 The logged in users message inbox
