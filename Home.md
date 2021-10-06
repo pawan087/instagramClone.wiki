@@ -1,1 +1,16 @@
-Welcome to the instagramClone wiki!
+# Welcome to the InstagramClone wiki!
+This example will be based off of [Instagram](https://www.instagram.com/).
+
+InstagramClone, a [Instagram](https://www.instagram.com/) clone, is a website that allows people to share their photo feeds and get recommendations on other photo feeds that they may like based on who they are following. They are also able to share their thoughts through comments.
+
+## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-Feature-List)
+List of features needed for the minimum viable product, MVP
+
+## [User Stories and Acceptance Criteria](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
+
+## [Database Schema](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/Database-Schema)
+Schema of the PostgresQL database
+
+## [API Documentation](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/API-Documentation)
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
