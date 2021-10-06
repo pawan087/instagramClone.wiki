@@ -19,7 +19,6 @@
 |   user_id    | integer      | not null  |
 |   title    | String      | not null  |
 | caption | String      |   none  |
-| email | String      | not null, unique    |
 | image_url | String      | not null    |
 
 * `user_id` references `Users` table
