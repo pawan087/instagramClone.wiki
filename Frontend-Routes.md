@@ -34,6 +34,13 @@ Editing Your feed
 * `DELETE /:userProfile`
 
 
+## `/image/:id`
+
+An individual image page
+
+* `GET /image/:id`
+
+
 ## `/results`
 
 * `GET /results`
