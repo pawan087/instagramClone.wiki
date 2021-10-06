@@ -3,7 +3,7 @@ This example will be based off of [Instagram](https://www.instagram.com/).
 
 InstagramClone, a [Instagram](https://www.instagram.com/) clone, is a website that allows people to share their photo feeds and get recommendations on other photo feeds that they may like based on who they are following. They are also able to share their thoughts through comments.
 
-## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-Feature-List)
+## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/User-Stories)
