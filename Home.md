@@ -12,7 +12,7 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
+## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
 Schema Image of the PostgresQL database
 
 ## [API Documentation](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/API-Documentation)
