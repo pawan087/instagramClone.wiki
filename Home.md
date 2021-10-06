@@ -12,6 +12,8 @@ Schema of the PostgresQL database
 ## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
 Schema Image of the PostgresQL database
 
+## [Frontend Routes](https://github.com/pawan087/instagramClone/wiki/MVP-List)
+All of the Frontend Routes that this website will have
 
 ## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP as well as bonus features
