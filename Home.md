@@ -6,7 +6,7 @@ InstagramClone, a [Instagram](https://www.instagram.com/) clone, is a website th
 ## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/User-Stories)
+## [User Stories and Acceptance Criteria](https://github.com/pawan087/instagramClone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
