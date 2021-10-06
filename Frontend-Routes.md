@@ -8,3 +8,12 @@ If the user is authenticated, It will show the Photo feed
 * `GET /`
 
 * `POST /login`
+
+## `/sign-up`
+Sign-up page
+ 
+This page displays a Signup form
+ 
+* `GET /sign-up`
+ 
+* `POST /sign-up`
