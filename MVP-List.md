@@ -1,6 +1,6 @@
 # 1. User login, logout, and Demo
        
-       * Users have limited access to the site if not logged in.
+       * `Users have limited access to the site if not logged in.`
        * Most actions will require the user to log in when accessing 
          the site. 
        * The splash page will be a login page. 
