@@ -53,3 +53,5 @@
 | id      | integer | not null, primary key |
 |   user_id    | integer      | not null  |
 |   user_follows_id   | integer      | not null  |
+* `user_id` references `Users` table
+* `user_follows_id` references `Users` table
