@@ -9,7 +9,16 @@
 | lastName | String      | not null    |
 | email | String      | not null, unique    |
 | hashedPassword | String      | not null    |
-|  created_at | timestamp      | not null    |
-|  updated_at | timestamp      | not null    |
 * Email `unique: true`
 * hashedPassword `unique: true`
+
+## `Images`
+ 
+| column name       | datatype           | details  |
+| ------------- |:-------------:| -----|
+| id      | integer | not null, primary key |
+|   user_id    | integer      | not null  |
+|   title    | String      | not null  |
+| caption | String      |   none  |
+| email | String      | not null, unique    |
+| image_url | String      | not null    |
