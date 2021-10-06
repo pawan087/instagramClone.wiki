@@ -6,15 +6,17 @@ InstagramClone, a [Instagram](https://www.instagram.com/) clone, is a website th
 ## [API Documentation](https://github.com/pawan087/instagramClone/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
+## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
+Schema of the PostgresQL database
+
+## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
+Schema Image of the PostgresQL database
+
+
 ## [MVP Feature List](https://github.com/pawan087/instagramClone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP as well as bonus features
 
 ## [User Stories and Acceptance Criteria](https://github.com/pawan087/instagramClone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
-Schema of the PostgresQL database
-
-## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema-Image)
-Schema Image of the PostgresQL database
 
