@@ -19,6 +19,6 @@ This page displays a Signup form
  
 * `POST /sign-up`
 
-# `/:userProfile`
+## `/:userProfile`
 
 * `GET /:user`
