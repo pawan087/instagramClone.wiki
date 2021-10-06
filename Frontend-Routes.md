@@ -9,6 +9,7 @@ If the user is authenticated, It will show the Photo feed
 
 * `POST /login`
 
+
 ## `/sign-up`
 Sign-up page
  
