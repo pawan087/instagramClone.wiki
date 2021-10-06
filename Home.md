@@ -9,8 +9,11 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/Database-Schema)
+## [Database Schema](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
 Schema of the PostgresQL database
+
+## [Database Schema Image](https://github.com/pawan087/instagramClone/wiki/Database-Schema)
+Schema Image of the PostgresQL database
 
 ## [API Documentation](https://github.com/Woods-Trevin/TripleConfirmedGames/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
