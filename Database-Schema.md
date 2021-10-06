@@ -22,3 +22,28 @@
 | caption | String      |   none  |
 | email | String      | not null, unique    |
 | image_url | String      | not null    |
+
+## `Likes`
+ 
+| column name       | datatype           | details  |
+| ------------- |:-------------:| -----|
+| id      | integer | not null, primary key |
+|   user_id    | integer      | not null  |
+|   image_id    | integer     | not null  |
+
+## `Comments`
+ 
+| column name       | datatype           | details  |
+| ------------- |:-------------:| -----|
+| id      | integer | not null, primary key |
+|   user_id    | integer      | not null  |
+|   image_id    | integer      | not null  |
+| body | String      |   not null  |
+
+## `Following`
+
+| column name       | datatype           | details  |
+| ------------- |:-------------:| -----|
+| id      | integer | not null, primary key |
+|   user_id    | integer      | not null  |
+|   user_follows_id   | integer      | not null  |
