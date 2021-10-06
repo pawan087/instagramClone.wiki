@@ -1,4 +1,4 @@
-## `/`
+# `/`
 ### Splash Page
 
 This page displays a Login form if the user is not authenticated
@@ -10,7 +10,7 @@ If the user is authenticated, It will show the Photo feed
 * `POST /login`
 
 
-## `/sign-up`
+# `/sign-up`
 Sign-up page
  
 This page displays a Signup form
