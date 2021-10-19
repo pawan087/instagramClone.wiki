@@ -5,8 +5,8 @@
          the site. 
        * The splash page will be a login page. 
        * If logged in, it will show their followers feed
-       * There will be a Demo User option when trying to log in
-* dd
+      * There will be a Demo User option when trying to log in
+
 
 # 2. Images
 
