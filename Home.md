@@ -1,4 +1,4 @@
-# Welcome to the InstagramClone wiki!
+# Welcome to the Kilogram wiki!
 This example will be based off of [Instagram](https://www.instagram.com/).
 
 Kilogram, a [Instagram](https://www.instagram.com/) clone, is a website that allows people to share their photo feeds and get recommendations on other photo feeds that they may like based on who they are following. They are also able to share their thoughts through comments.
