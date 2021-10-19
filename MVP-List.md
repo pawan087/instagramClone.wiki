@@ -4,7 +4,7 @@
        * Most actions will require the user to log in when accessing 
          the site. 
        * The splash page will be a login page. 
-       * If logged in, it will show their followers feed
+* If logged in, it will show their followers feed
 * There will be a Demo User option when trying to log in
 
 
